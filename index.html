@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07110d">
+  <title>Intraday Bulls | Market Education</title>
+  <meta name="description" content="Telugu and English stock market education, chart basics and risk awareness.">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1684907792995726');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1684907792995726&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+
+    body {
+      min-height: 100svh;
+      min-height: 100dvh;
+      padding: max(12px, env(safe-area-inset-top)) 14px max(12px, env(safe-area-inset-bottom));
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      color: #f3f8f3;
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(101, 224, 86, .16), transparent 38%),
+        radial-gradient(ellipse at 90% 92%, rgba(20, 149, 102, .14), transparent 40%),
+        #07110d;
+      font-family: Inter, system-ui, -apple-system, "Noto Sans Telugu", "Segoe UI", sans-serif;
+    }
+
+    .card {
+      width: min(100%, 390px);
+      max-height: 100%;
+      overflow: auto;
+      padding: clamp(17px, 4vh, 27px) 21px 16px;
+      text-align: center;
+      border: 1px solid rgba(181, 255, 164, .15);
+      border-radius: 24px;
+      background: rgba(14, 27, 19, .9);
+      box-shadow: 0 22px 70px rgba(0, 0, 0, .42);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .logo {
+      position: relative;
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 12px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border: 2px solid rgba(153, 242, 125, .8);
+      border-radius: 50%;
+      background: linear-gradient(145deg, #1d4826, #122b20);
+      color: #c5ffad;
+      box-shadow: 0 0 26px rgba(117, 224, 82, .22);
+      font-size: 22px;
+      font-weight: 850;
+      letter-spacing: 1px;
+    }
+
+    .logo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .eyebrow {
+      margin: 0 0 6px;
+      color: #a7f28e;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(27px, 7vw, 34px);
+      line-height: 1.1;
+      letter-spacing: -.7px;
+    }
+
+    .intro {
+      max-width: 325px;
+      margin: 10px auto 15px;
+      color: #c5d2c7;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .topics {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 0 0 17px;
+    }
+
+    .topic {
+      padding: 7px 10px;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 999px;
+      background: rgba(255,255,255,.045);
+      color: #dce8dc;
+      font-size: 11px;
+    }
+
+    .cta {
+      width: 100%;
+      min-height: 51px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      border-radius: 13px;
+      background: linear-gradient(100deg, #a7f27e, #68dca2);
+      color: #0c2011;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .15px;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(104, 220, 119, .2);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .timer {
+      margin: 9px 0 0;
+      color: #aebcaf;
+      font-size: 11px;
+    }
+
+    .timer strong { color: #a7f28e; }
+
+    .disclaimer {
+      max-width: 330px;
+      margin: 12px auto 0;
+      color: #91a092;
+      font-size: 10px;
+      line-height: 1.5;
+    }
+
+    @media (max-height: 650px) {
+      .card { padding: 12px 18px; }
+      .logo { width: 58px; height: 58px; margin-bottom: 8px; }
+      .intro { margin: 7px auto 10px; }
+      .topics { margin-bottom: 11px; }
+      .cta { min-height: 46px; }
+      .disclaimer { margin-top: 8px; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="logo" aria-label="Intraday Bulls logo">
+      IB
+      <img src="https://github.com/manishbhai8329-hue/intradyimage/releases/download/yk/intra.jpg" alt="Intraday Bulls logo" onerror="this.remove()">
+    </div>
+
+    <p class="eyebrow">తెలుగులో &amp; Englishలో Market Education</p>
+    <h1>Intraday Bulls</h1>
+
+    <p class="intro">
+      మార్కెట్ ప్రాథమికాలు, చార్ట్ అవగాహన, రిస్క్ మేనేజ్‌మెంట్ గురించి
+      సులభంగా నేర్చుకోండి.
+      <br>
+      Learn market basics, chart concepts and risk awareness in simple language.
+    </p>
+
+    <div class="topics" aria-label="Learning topics">
+      <span class="topic">Market Basics</span>
+      <span class="topic">Chart Learning</span>
+      <span class="topic">Risk Awareness</span>
+    </div>
+
+    <a class="cta" id="joinButton" href="https://t.me/+LPJsrlBFm94xZmU1">
+      JOIN FREE TELEGRAM CHANNEL
+    </a>
+
+    <p class="timer" aria-live="polite">
+      కమ్యూనిటీకి వెళ్లడానికి <strong><span id="seconds">10</span> సెకన్లు</strong>
+      <br>
+      Opening the community in <strong><span id="secondsEnglish">10</span> seconds</strong>
+    </p>
+
+    <p class="disclaimer">
+      విద్యా ప్రయోజనాల కోసం మాత్రమే. ఇది ఆర్థిక సలహా కాదు.
+      మార్కెట్‌లో పెట్టుబడులకు రిస్క్ ఉంటుంది.
+      <br>
+      Educational content only. Not financial advice. Market investments involve risk.
+    </p>
+  </main>
+
+  <script>
+    const telegramUrl = 'https://t.me/+LPJsrlBFm94xZmU1';
+
+    document.getElementById('joinButton').addEventListener('click', function () {
+      if (typeof fbq === 'function') fbq('track', 'Subscribe');
+    });
+
+    let secondsLeft = 10;
+    const timer = setInterval(function () {
+      secondsLeft -= 1;
+      document.getElementById('seconds').textContent = secondsLeft;
+      document.getElementById('secondsEnglish').textContent = secondsLeft;
+
+      if (secondsLeft <= 0) {
+        clearInterval(timer);
+        if (typeof fbq === 'function') fbq('trackCustom', 'AutoRedirect');
+        window.location.href = telegramUrl;
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
